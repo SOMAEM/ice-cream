@@ -1,6 +1,6 @@
 <script setup>
 import { ref, computed } from 'vue'
-import { IceCream, ShoppingCart, Plus, Minus, Trash2, X, CheckCircle2 } from 'lucide-vue-next'
+import { IceCream, ShoppingCart, Plus, Minus, Trash2, X, CheckCircle2, DogIcon } from 'lucide-vue-next'
 
 const categories = ['All', 'Classic', 'Fruity', 'Chocolate & Nuts']
 const selectedCategory = ref('All')
@@ -55,6 +55,38 @@ const flavors = ref([
     price: 4.0,
     description: 'Bold freshly brewed espresso swirled into sweet cream.',
     emoji: '☕',
+  },
+  {
+    id: 7,
+    name: 'Classic Espresso Cream',
+    category: 'Classic',
+    price: 4.0,
+    description: 'Bold freshly brewed espresso swirled into sweet cream.',
+    emoji: '🍌',
+  },
+  {
+    id: 7,
+    name: 'Classic Espresso Cream',
+    category: 'Classic',
+    price: 4.0,
+    description: 'Bold freshly brewed espresso swirled into sweet cream.',
+    emoji: '🍇',
+  },
+  {
+    id: 7,
+    name: 'Classic Espresso Cream',
+    category: 'Classic',
+    price: 4.0,
+    description: 'Bold freshly brewed espresso swirled into sweet cream.',
+    emoji: '🍍',
+  },
+  {
+    id: 7,
+    name: 'Classic Espresso Cream',
+    category: 'Fruity',
+    price: 4.0,
+    description: 'Bold freshly brewed espresso swirled into sweet cream.',
+    emoji: '🍍',
   },
 ])
 
